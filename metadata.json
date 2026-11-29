@@ -1,0 +1,6 @@
+{
+  "name": "VIRTUO",
+  "description": "Ecossistema de Tecnologia Musical, Educação, Produção e Comunidade",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
