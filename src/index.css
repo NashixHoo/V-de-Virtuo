@@ -1,1 +1,40 @@
+/**
+ * @license
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
 @import "tailwindcss";
+
+@theme {
+  --color-virtuo-wine: #7B1E2B;
+  --color-virtuo-cherry: #B52A3A;
+  --color-virtuo-graphite: #25252A;
+  --color-virtuo-gold: #F5C542;
+  --color-virtuo-darkbg: #0E0709;
+  --color-virtuo-surface: #22141A;
+  --color-virtuo-accent: #E05368;
+  --color-virtuo-accent-secondary: #FF6B81;
+}
+
+body {
+  background-color: var(--color-virtuo-darkbg);
+  color: #F8F7F4;
+  font-family: 'Montserrat', 'Poppins', system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0E0709;
+}
+::-webkit-scrollbar-thumb {
+  background: #25252A;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #7B1E2B;
+}
